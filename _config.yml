@@ -15,6 +15,9 @@ avatar: https://avatars0.githubusercontent.com/u/5409444
 # Flags below are optional
 #
 
+# Booking page linked from the nav
+booking_url: https://calendar.app.google/qKJ3BQHFCMVDfzpt6
+
 # Includes an icon in the footer for each username you enter
 footer-links:
   dribbble:
@@ -67,6 +70,7 @@ sass:
 plugins:
   - jekyll-sitemap # Create a sitemap using the official Jekyll sitemap gem
   - jekyll-feed # Create an Atom feed using the official Jekyll feed gem
+  - jekyll-redirect-from # Keep old URLs (like /about/) working after a move
 
 # Exclude these files from your production _site
 exclude:
