@@ -19,7 +19,7 @@ Along the way I learned to ask which numbers deserve trust, and how a metric can
 - **Building:** [research-watcher](https://github.com/emilyhoughkovacs/research-watcher) is a daily pipeline that uses the Claude API to rank and summarize new AI papers.
 - **Community:** In San Francisco I've co-hosted an AI Research Circle session on Constitutional AI and hosted a screening and discussion of *The Thinking Game*.
 
-If you're working on evaluations, interpretability, or AI governance and could use someone who is rigorous about measurement, I'd love to talk.
+If you're working on evaluations, interpretability, or AI governance and could use someone who is rigorous about measurement, I'd love to talk. [Book a call](https://calendar.app.google/qKJ3BQHFCMVDfzpt6).
 
 ### Background
 
@@ -29,5 +29,6 @@ The blog started in 2016 with projects from the Metis Data Science Bootcamp in N
 
 ### Contact
 
+[Book a call](https://calendar.app.google/qKJ3BQHFCMVDfzpt6)<br>
 [emilyhoughkovacs@gmail.com](mailto:emilyhoughkovacs@gmail.com)<br>
 [LinkedIn](https://www.linkedin.com/in/emilyhoughkovacs)
