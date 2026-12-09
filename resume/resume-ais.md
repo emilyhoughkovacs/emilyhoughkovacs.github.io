@@ -27,11 +27,10 @@ linkedin.com/in/emilyhoughkovacs \ \textbar\ www.emilyhk.com \ \textbar\ github.
 
 ## Summary
 
-Senior data scientist with 10+ years at Reddit, Meta, and Spotify, now transitioning full-time into AI safety. Track record of building from zero: Spotify's creator-side metrics suite, adopted as source of truth across teams, and the measurement foundation for Reddit's ads attribution domain, which had none. Turns ambiguous problems into measurable ones, partners across product, engineering, and business, and has hosted AI safety community events in San Francisco.
+Senior data scientist with 12+ years at Reddit, Meta, and Spotify, now transitioning full-time into AI safety. Track record of building from zero: Spotify's creator-side metrics suite, adopted as source of truth across teams, and the measurement foundation for Reddit's ads attribution domain, which had none. Turns ambiguous problems into measurable ones, partners across product, engineering, and business, and has hosted AI safety community events in San Francisco.
 
 ## AI Safety
 
-**[Mercial Research Fellowship](https://mercial.uk/fellowship)** --- writing with three co-authors on the current state of AI safety. \hfill Oct -- Nov 2026 \
 **[BlueDot Technical AI Safety Course](https://bluedot.org/courses/technical-ai-safety)** --- six-day intensive introduction to technical AI safety \& alignment. \hfill Oct 2026 \
 **Nightingale** --- work trial: triaged follow-up report from the collusion.wiki agent swarm investigation. \hfill Sep -- Oct 2026 \
 **Community Building** --- co-hosted an AI Research Circle session on Constitutional AI. \hfill Mar 2026 \
@@ -81,4 +80,5 @@ Senior data scientist with 10+ years at Reddit, Meta, and Spotify, now transitio
 **Languages \& Libraries:** Python (pandas, NumPy, scikit-learn, statsmodels, matplotlib), SQL (expert) \
 **Statistics \& Measurement:** statistical modeling, observational analysis, metric design, forecasting, model evaluation \
 **Data Platforms \& Pipelines:** GCP BigQuery, PostgreSQL, Hive, HDFS, Airflow, ETL, data pipelines \
+**AI / ML Tooling:** LLM APIs (OpenAI, Anthropic), embeddings \& vector search, Claude Code, Cursor \
 **Communication:** Tableau, dashboards, stakeholder-facing analysis for technical and non-technical audiences

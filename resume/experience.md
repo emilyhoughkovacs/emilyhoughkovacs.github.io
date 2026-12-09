@@ -28,6 +28,7 @@ Lines without a tag appear everywhere.
 - Pioneered the metrics suite for the creator side of the music marketplace, adopted as the source of truth across creator-facing teams.
 - Built monitoring for time-to-delivery of podcast content, surfacing supply-chain bottlenecks for podcast partnerships.
 - [only: resume linkedin] Built and maintained Tableau dashboards tracking performance of internal and external editorial tools.
+- [only: linkedin] First and lead data scientist on Spotify for Artists, a 0-to-1 initiative. Designed its first KPI, showed engineers where to add logs to track activity, and built the data pipeline.
 - Produced creator-side insights for Spotify Wrapped '22 and '23 (top editorial tracks, artists, albums), surfaced in Spotify's public, consumer-facing product.
 
 [only: resume linkedin] **Capitol Records, Universal Music Group** --- Data Scientist \hfill November 2021 -- June 2022

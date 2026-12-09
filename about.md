@@ -6,13 +6,13 @@ redirect_from:
   - /about/
 ---
 
-### More Information
+Hi, I'm Emily.
 
-Emily Hough-Kovacs is a data scientist with over ten years of experience. This blog consolidates her insights from projects completed during the Winter 2016 cohort of the now-defunct Metis Data Science Bootcamp in New York City.
+I turn ambiguous problems into measurable ones. I work with AI every day, and I'm concerned about AI safety. After 12+ years in data science (Reddit, [Meta](https://www.meta.com/), [Spotify](https://open.spotify.com/user/emilyhoughkovacs)), I'm transitioning my career into AI safety full time.
 
-Emily has previously worked at companies like [Meta](https://www.meta.com/metaverse/), [Spotify](https://open.spotify.com/user/emilyhoughkovacs), and Tumblr. She is a proud alumna of [Barnard College](https://math.barnard.edu/), the liberal arts college for women in New York City, where she studied Mathematics-Computer Science.
+I think AI affects everyone, and I care deeply about humanity, including children and people who aren't tech-savvy. I want to help make sure AI works for humans, rather than causing harm to us.
 
-Emily lives in San Francisco, California and is originally from from New Hampshire. Beyond data science, she also loves [Soulcycle](https://www.soul-cycle.com/), learning foreign languages, and her loyal companion, a cockapoo named [Teddy](https://www.instagram.com/theodoreroofvelt/). 
+I live in San Francisco and I'm originally from New Hampshire. I studied math and computer science at [Barnard](https://math.barnard.edu/). Beyond work, I love [SoulCycle](https://www.soul-cycle.com/), learning foreign languages, and my loyal companion, a cockapoo named [Teddy](https://www.instagram.com/theodoreroofvelt/).
 
 ### Contact
 
