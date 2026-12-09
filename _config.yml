@@ -23,18 +23,11 @@ goatcounter: emilyhk
 
 # Includes an icon in the footer for each username you enter
 footer-links:
-  dribbble:
   email: emilyhoughkovacs@gmail.com
-  facebook:
-  flickr:
   github: emilyhoughkovacs
-  instagram: emilyhk613
   linkedin: emilyhoughkovacs
-  pinterest:
-  rss: # just type anything here for a working RSS icon
-  twitter: EmHoughKovacs
-  stackoverflow: # your stackoverflow profile, e.g. "users/50476/bart-kiers"
-  youtube: # channel/<your_long_string> or user/<user-name>
+  x: emilyh9s
+  instagram: emilyhk613
 
 
 # Enter your Disqus shortname (not your username) to enable commenting on posts
