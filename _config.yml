@@ -18,6 +18,9 @@ avatar: https://avatars0.githubusercontent.com/u/5409444
 # Booking page linked from the nav
 booking_url: https://calendar.app.google/qKJ3BQHFCMVDfzpt6
 
+# GoatCounter account name for cookieless analytics (emilyhk.goatcounter.com)
+goatcounter: emilyhk
+
 # Includes an icon in the footer for each username you enter
 footer-links:
   dribbble:
