@@ -20,7 +20,7 @@ In the past year I:
 
 - completed BlueDot's [Technical AI Safety course](https://bluedot.org/courses/technical-ai-safety)
 - did a short work trial with [Nightingale](https://nightingalecollective.org/), analyzing a follow-up report on the [collusion.wiki](https://collusion.wiki/) agent swarm investigation
-- co-hosted an [AI Research Circle](https://luma.com/izdsdw78) on Anthropic's constitution and Constitutional AI (61 people came), and hosted a [screening of The Thinking Game](https://luma.com/4fql75wf)
+- co-hosted an [AI Research Circle](https://luma.com/izdsdw78) on Anthropic's constitution and Constitutional AI (61 people signed up), and hosted a [screening of The Thinking Game](https://luma.com/4fql75wf)
 - built [research-watcher](https://github.com/emilyhoughkovacs/research-watcher), which emails me a digest of new alignment and safety research
 - showed up at reading groups and events at Lighthaven, Mox, Constellation and The Commons
 
