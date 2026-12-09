@@ -8,7 +8,7 @@ redirect_from:
 
 Hi, I'm Emily.
 
-I'm an AI-native technical generalist who's concerned about AI safety. After 12+ years in data science (Reddit, [Meta](https://www.meta.com/), [Spotify](https://open.spotify.com/user/emilyhoughkovacs)), I'm transitioning my career into AI safety full time.
+I'm a technical generalist who works with AI every day and is concerned about AI safety. After 12+ years in data science (Reddit, [Meta](https://www.meta.com/), [Spotify](https://open.spotify.com/user/emilyhoughkovacs)), I'm transitioning my career into AI safety full time.
 
 I think AI affects everyone, and I care deeply about humanity, including children and people who aren't tech-savvy. I want to help make sure AI works for humans, rather than causing harm to us.
 
