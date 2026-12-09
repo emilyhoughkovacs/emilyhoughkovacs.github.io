@@ -1,4 +1,5 @@
 ---
+mathjax: true
 layout: post
 title: "Hypothesis Testing: Assumptions and Non-Parametric Tests"
 date: 2022-06-28 16:27:00
