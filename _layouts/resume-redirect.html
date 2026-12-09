@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>{{ page.title }} – {{ site.name }}</title>
+    <link rel="canonical" href="{{ page.pdf | absolute_url }}">
+    <noscript><meta http-equiv="refresh" content="0; url={{ site.baseurl }}{{ page.pdf }}"></noscript>
+    <!--
+      Counts the visit in GoatCounter (any ?ref=company shows under Top referrers),
+      then opens the PDF. If GoatCounter is blocked or slow, it opens the PDF anyway.
+    -->
+    <script>
+      (function () {
+        var pdf = '{{ site.baseurl }}{{ page.pdf }}', gone = false;
+        function go() { if (!gone) { gone = true; window.location.replace(pdf); } }
+        window.goatcounter = { no_onload: true };
+        setTimeout(go, 1200);
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://gc.zgo.at/count.js';
+        s.dataset.goatcounter = 'https://{{ site.goatcounter }}.goatcounter.com/count';
+        s.onload = function () {
+          try {
+            var q = new URLSearchParams(window.location.search);
+            window.goatcounter.count({
+              path: window.location.pathname,
+              referrer: q.get('ref') || q.get('utm_source') || document.referrer || ''
+            });
+          } catch (e) {}
+          setTimeout(go, 300);
+        };
+        s.onerror = go;
+        document.head.appendChild(s);
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Opening {{ page.title }}… If it doesn’t open, <a href="{{ site.baseurl }}{{ page.pdf }}">download the PDF</a>.</p>
+  </body>
+</html>
