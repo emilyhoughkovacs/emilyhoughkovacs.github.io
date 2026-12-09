@@ -27,7 +27,7 @@ linkedin.com/in/emilyhoughkovacs \ \textbar\ www.emilyhk.com \ \textbar\ github.
 
 ## Summary
 
-Senior data scientist with 10+ years at Reddit, Meta, and Spotify, now transitioning full-time into AI safety. Track record of building from zero: Spotify's creator-side metrics suite, adopted as source of truth across teams, and the measurement foundation for Reddit's ads attribution domain, which had none. Turns ambiguous problems into measurable ones, partners across product, engineering, and business, and has hosted AI safety community events in San Francisco.
+Senior data scientist with 12+ years at Reddit, Meta, and Spotify, now transitioning full-time into AI safety. Track record of building from zero: Spotify's creator-side metrics suite, adopted as source of truth across teams, and the measurement foundation for Reddit's ads attribution domain, which had none. Turns ambiguous problems into measurable ones, partners across product, engineering, and business, and has hosted AI safety community events in San Francisco.
 
 ## AI Safety
 
@@ -76,4 +76,5 @@ Senior data scientist with 10+ years at Reddit, Meta, and Spotify, now transitio
 **Languages \& Libraries:** Python (pandas, NumPy, scikit-learn, statsmodels, matplotlib), SQL (expert) \
 **Statistics \& Measurement:** statistical modeling, observational analysis, metric design, forecasting, model evaluation \
 **Data Platforms \& Pipelines:** GCP BigQuery, PostgreSQL, Hive, HDFS, Airflow, ETL, data pipelines \
+**AI / ML Tooling:** LLM APIs (OpenAI, Anthropic), embeddings \& vector search, Claude Code, Cursor \
 **Communication:** Tableau, dashboards, stakeholder-facing analysis for technical and non-technical audiences

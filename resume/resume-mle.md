@@ -27,7 +27,7 @@ linkedin.com/in/emilyhoughkovacs \ \textbar\ www.emilyhk.com \ \textbar\ github.
 
 ## Summary
 
-Senior data scientist with 10+ years turning large-scale product data into rigorous measurement and decisions at Reddit, Meta, and Spotify. Now transitioning full-time into machine learning and AI, from hands-on classical ML (random forest ensembles, NMF, word2vec embeddings) to LLM pipelines on the Anthropic API. Strong Python foundation; building depth in deep learning and transformer-based language models.
+Senior data scientist with 12+ years turning large-scale product data into rigorous measurement and decisions at Reddit, Meta, and Spotify. Now transitioning full-time into machine learning and AI, from hands-on classical ML (random forest ensembles, NMF, word2vec embeddings) to LLM pipelines on the Anthropic API. Strong Python foundation; building depth in deep learning and transformer-based language models.
 
 ## Projects
 
