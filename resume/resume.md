@@ -39,6 +39,8 @@ Senior data scientist with 12+ years turning large-scale product data into the m
 
 ## Experience
 
+<!-- BEGIN experience: generated from experience.md, edit that file and run ./build.sh -->
+
 **Reddit** --- Senior Data Scientist, Ads Marketplace \hfill March 2026 -- October 2026
 
 - Owned data science for the identity matching and attribution domain, standing up its measurement foundation (metric taxonomy, pipelines, reporting) in a system that had no true measurement; validated engineering's opportunity-sizing against source data.
@@ -54,8 +56,8 @@ Senior data scientist with 12+ years turning large-scale product data into the m
 **Spotify** --- Data Scientist \hfill Aug 2022 -- March 2024 \
 \mbox{}\hfill May 2016 -- May 2021
 
-- Pioneered metrics suite for the creator side of the music marketplace, adopted as source of truth across creator-facing teams.
-- Evaluated and monitored time-to-delivery of podcast content, surfacing supply-chain bottlenecks for podcast partnerships.
+- Pioneered the metrics suite for the creator side of the music marketplace, adopted as the source of truth across creator-facing teams.
+- Built monitoring for time-to-delivery of podcast content, surfacing supply-chain bottlenecks for podcast partnerships.
 - Built and maintained Tableau dashboards tracking performance of internal and external editorial tools.
 - Produced creator-side insights for Spotify Wrapped '22 and '23 (top editorial tracks, artists, albums), surfaced in Spotify's public, consumer-facing product.
 
@@ -67,6 +69,8 @@ Senior data scientist with 12+ years turning large-scale product data into the m
 **Tumblr** --- Product Analyst \hfill September 2014 -- October 2015
 
 - Extracted business insights for a platform serving 250M+ blogs and 60M+ posts/day; automated reporting and built a Flask app to run and email ad-hoc Hive jobs.
+
+<!-- END experience -->
 
 ## Education
 

@@ -44,6 +44,8 @@ Senior data scientist with 12+ years at Reddit, Meta, and Spotify, now transitio
 
 ## Experience
 
+<!-- BEGIN experience: generated from experience.md, edit that file and run ./build.sh -->
+
 **Reddit** --- Senior Data Scientist, Ads Marketplace \hfill March 2026 -- October 2026
 
 - Owned data science for the identity matching and attribution domain, standing up its measurement foundation (metric taxonomy, pipelines, reporting) in a system that had no true measurement; validated engineering's opportunity-sizing against source data.
@@ -66,6 +68,8 @@ Senior data scientist with 12+ years at Reddit, Meta, and Spotify, now transitio
 **Tumblr** --- Product Analyst \hfill September 2014 -- October 2015
 
 - Extracted business insights for a platform serving 250M+ blogs and 60M+ posts/day; automated reporting and built a Flask app to run and email ad-hoc Hive jobs.
+
+<!-- END experience -->
 
 ## Education
 

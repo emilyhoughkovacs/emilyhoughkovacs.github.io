@@ -13,12 +13,13 @@ description: Draft or revise a role-tailored resume variant in this repo (resume
 |---|---|
 | `resume/resume.md` | Base resume. Source of `/resume.pdf`, and the source of truth for every locked section. |
 | `resume/resume-<XX>.md` | Role-tailored variants (`ls resume/*.md` for the current set). |
-| `resume/build.sh` | pandoc + xelatex. Builds `resume/<name>.md` to `<repo root>/<name>.pdf`, which GitHub Pages serves at `emilyhk.com/<name>.pdf`. |
+| `resume/experience.md` | Single source for the Experience section and the LinkedIn Experience boxes (`resume/linkedin-experience.md`). |
+| `resume/build.sh` | Runs `generate.py`, then pandoc + xelatex. Builds `resume/<name>.md` to `<repo root>/<name>.pdf`, which GitHub Pages serves at `emilyhk.com/<name>.pdf`. |
 | `resume.html` + the nav link in `_layouts/default.html` | Both point at `/resume-ds.pdf` (switched from the base resume on 2026-10-14). |
 
 ## Hard rules
 
-1. **Locked sections: Skills & Tools, Experience, Education.** Copy them verbatim from `resume/resume.md`. Never change them unless Emily and Claude have discussed the change first. If she approves one, ask whether it applies to the base and every variant, or only this one.
+1. **Locked sections: Skills & Tools, Experience, Education.** Experience lives in `resume/experience.md` and is copied into `resume.md`, `resume-ds.md` and `resume-ais.md` (between the BEGIN/END experience markers) and into `resume/linkedin-experience.md` by `resume/generate.py`, which `build.sh` runs first. Edit roles and bullets only in `experience.md`; a new variant gets the markers to join. Copy the other locked sections verbatim from `resume/resume.md`. Never change them unless Emily and Claude have discussed the change first. If she approves one, ask whether it applies to the base and every variant, or only this one.
 2. **The Summary is the main lever.** Most of a draft's work happens here.
 3. **Projects changes only for real, current work.** Ask Emily whether she has relevant current project work, and never invent a project. When Projects changes, ask "this variant only, or the base and every variant?"
 4. **Build after every draft:** `resume/build.sh resume-<XX>.md`. Build the single file. The no-argument form rebuilds every PDF, so use it only when a change touched every variant. Then report the page count and show Emily the PDF.

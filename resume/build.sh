@@ -25,11 +25,15 @@ if ! command -v xelatex >/dev/null 2>&1; then
   exit 1
 fi
 
-# Sources: explicit args, or every markdown file in this folder.
+# Copy the shared Experience section (experience.md) into each resume and
+# refresh linkedin-experience.md before building, so they can't drift apart.
+python3 ./generate.py
+
+# Sources: explicit args, or every resume*.md in this folder.
 if [ "$#" -gt 0 ]; then
   sources=("$@")
 else
-  sources=(*.md)
+  sources=(resume*.md)
 fi
 
 for SRC in "${sources[@]}"; do
