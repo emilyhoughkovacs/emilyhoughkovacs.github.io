@@ -14,11 +14,11 @@ description: Draft or revise a role-tailored resume variant in this repo (resume
 | `resume/resume.md` | Internal master. Any length. |
 | `resume/resume-<XX>.md` | Role variants, one page each (`ls resume/*.md`). Company-specific ones (e.g. `resume-uber`) stay local: never commit them; gitignore their PDFs. |
 | `resume/build.sh` | pandoc + xelatex. Builds `resume/<name>.md` to `<repo root>/<name>.pdf`, served at `emilyhk.com/<name>.pdf`. Prints page counts and warns when a variant runs past one page. |
-| `resume.html` + nav link in `_layouts/default.html` | Both point at `/resume-ds.pdf`. |
+| `resume.html` + nav link in `_layouts/default.html` | Both point at `/resume-ds.pdf`. GoatCounter can't count direct PDF hits or this layout-less redirect; tracked per-variant URLs are an open task (`~/ehk-os/tasks/site-tracked-resume-urls.md`). |
 
 ## Rules
 
-1. **Truthfulness.** Every line must be backed by the Experience facts in `career.md`. Never add a skill or framework from a posting that she doesn't have; name the gap to her instead.
+1. **Truthfulness.** Every line must be backed by the Experience facts in `career.md`. Never add a skill or framework from a posting that she doesn't have; name the gap to her instead. Public numbers (e.g. Wrapped reach) need a source: web-search them, then record the figure and source in `career.md`. Her memory of a number can be off (she guessed Wrapped 2022 beat 2023; it didn't).
 2. **The Summary is the main lever.** About 3 sentences, 60 to 80 words, 4 rendered lines at most. Use an implied subject, never "I". Order: identity, years and companies; then direction; then evidence. Name methods, not categories, and use posting keywords only where they're true.
 3. **Projects change only for real work.** Ask whether a change applies to this variant only or to every variant.
 4. **Length.** Variants fit one page; `resume.md` can run long. If a variant overflows, show her what spills and propose cuts. Don't cut without her OK.
@@ -41,6 +41,7 @@ description: Draft or revise a role-tailored resume variant in this repo (resume
    2. *Facts pass:* write whatever she confirmed or ruled out into `career.md` → Experience facts.
    3. *File revision:* fold workflow learnings into this skill and `build.sh`.
 6. **Commit** with the `/commit` flow:
+   - `git fetch` first: her emilyhk.com Claude project also pushes resume edits to `master`. If PDFs conflict, resolve the `.md` files, rebuild every PDF, and finish with a merge (never rebase or force-push without asking).
    - Show her the commit message only, not the file list, and push on her OK.
    - Never commit company-specific variants.
    - After a push, check the deploy (`gh run list -L1`), then confirm the live file with `curl -sI "https://emilyhk.com/resume-<XX>.pdf?v=$(date +%s)"`.
