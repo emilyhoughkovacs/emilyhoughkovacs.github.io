@@ -16,3 +16,6 @@ data/
 *.pkl
 *.joblib
 .ipynb_checkpoints/
+
+# Company-tailored resume kept local, not served (2026-12-12)
+resume-uber.pdf

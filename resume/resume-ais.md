@@ -27,7 +27,7 @@ linkedin.com/in/emilyhoughkovacs \ \textbar\ www.emilyhk.com \ \textbar\ github.
 
 ## Summary
 
-Senior data scientist with 10+ years at Reddit, Meta, and Spotify, now transitioning full-time into AI safety. Track record of building from zero: Spotify's creator-side metrics suite, adopted as source of truth across teams, and the measurement foundation for Reddit's ads attribution domain, which had none. Turns ambiguous problems into measurable ones, partners across product, engineering, and business, and has hosted AI safety community events in San Francisco.
+Senior data scientist with 10+ years at Reddit, Meta, and Spotify, now transitioning full-time into AI safety. Track record of building from zero, including Spotify's creator-side metrics suite, adopted as source of truth across teams. Turns ambiguous problems into measurable ones, partners across product, engineering, and business, and has hosted AI safety community events in San Francisco.
 
 ## AI Safety
 
@@ -45,11 +45,11 @@ Senior data scientist with 10+ years at Reddit, Meta, and Spotify, now transitio
 
 ## Experience
 
-**Reddit** --- Senior Data Scientist, Ads Marketplace \hfill March 2026 -- October 2026
+**Reddit** --- Senior Data Scientist (Contract), Ads Marketplace \hfill March 2026 -- October 2026
 
-- Owned data science for the identity matching and attribution domain, standing up its measurement foundation (metric taxonomy, pipelines, reporting) in a system that had no true measurement; validated engineering's opportunity-sizing against source data.
-- Built two Airflow ETL pipelines powering an internal dashboard for ads-engineering data amendments and make-goods during account incident remediation, keeping billed and reported figures consistent while cutting manual ticket overhead.
-- Built a supply-and-demand monitoring dashboard surfacing contextual ad-to-post relevance signals across the marketplace, informing inventory and pacing decisions.
+- Built two Airflow ETL pipelines powering an internal dashboard for ads data amendments and make-goods.
+- Owned data science for identity matching and attribution, developing its metric taxonomy; validated engineering's opportunity sizing against source data.
+- Built a supply-and-demand dashboard tracking contextual ad-to-post relevance across the ads marketplace.
 
 **Meta** --- Senior Data Scientist, Reality Labs \hfill July 2024 -- August 2025
 
@@ -62,7 +62,7 @@ Senior data scientist with 10+ years at Reddit, Meta, and Spotify, now transitio
 
 - Pioneered the metrics suite for the creator side of the music marketplace, adopted as the source of truth across creator-facing teams.
 - Built monitoring for time-to-delivery of podcast content, surfacing supply-chain bottlenecks for podcast partnerships.
-- Produced creator-side insights for Spotify Wrapped '22 and '23 (top editorial tracks, artists, albums), surfaced in Spotify's public, consumer-facing product.
+- Produced creator-side insights (top editorial tracks, artists, albums) for Spotify Wrapped '22 and '23, which engaged 156M and 225M+ users.
 
 **Tumblr** --- Product Analyst \hfill September 2014 -- October 2015
 

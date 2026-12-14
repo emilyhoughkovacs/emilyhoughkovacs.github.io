@@ -5,115 +5,60 @@ description: Draft or revise a role-tailored resume variant in this repo (resume
 
 # Skill: Resume Drafting
 
-**Trigger:** `/resume`, "new resume draft", "tailor my resume for <role/link>", "rework my summary"
+**Source of truth for every claim:** `~/ehk-os/career.md`, sections "Experience facts" and "Positioning". Read them first. Don't copy facts into this file.
 
 ## Files
 
 | Path | What |
 |---|---|
-| `resume/resume.md` | Base resume. Source of `/resume.pdf`, and the source of truth for every locked section. |
-| `resume/resume-<XX>.md` | Role-tailored variants (`ls resume/*.md` for the current set). |
-| `resume/build.sh` | pandoc + xelatex. Builds `resume/<name>.md` to `<repo root>/<name>.pdf`, which GitHub Pages serves at `emilyhk.com/<name>.pdf`. |
-| `resume.html` + the nav link in `_layouts/default.html` | Both point at `/resume-ds.pdf` (switched from the base resume on 2026-10-14). |
+| `resume/resume.md` | Internal master. Any length. |
+| `resume/resume-<XX>.md` | Role variants, one page each (`ls resume/*.md`). Company-specific ones (e.g. `resume-uber`) stay local: never commit them; gitignore their PDFs. |
+| `resume/build.sh` | pandoc + xelatex. Builds `resume/<name>.md` to `<repo root>/<name>.pdf`, served at `emilyhk.com/<name>.pdf`. Prints page counts and warns when a variant runs past one page. |
+| `resume.html` + nav link in `_layouts/default.html` | Both point at `/resume-ds.pdf`. |
 
-## Hard rules
+## Rules
 
-1. **Locked sections: Skills & Tools, Experience, Education.** Copy them verbatim from `resume/resume.md`. Never change them unless Emily and Claude have discussed the change first. If she approves one, ask whether it applies to the base and every variant, or only this one.
-2. **The Summary is the main lever.** Most of a draft's work happens here.
-3. **Projects changes only for real, current work.** Ask Emily whether she has relevant current project work, and never invent a project. When Projects changes, ask "this variant only, or the base and every variant?"
-4. **Build after every draft:** `resume/build.sh resume-<XX>.md`. Build the single file. The no-argument form rebuilds every PDF, so use it only when a change touched every variant. Then report the page count and show Emily the PDF.
-5. **Never trim to fit the page without Emily's review.** Don't shorten a project description, drop a project, cut summary text or tighten a bullet just to make a page fit. Report the overflow, say what would have to go, and wait for her decision. Two pages can be fine for some variants; that is her call, not a default to optimize away. The base resume is two pages by her choice (2026-10-14), so don't try to compress it.
-6. **Truthfulness.** Every summary claim has to be backed by something in Experience or Projects. Never add a skill or framework from a job posting that Emily doesn't have; name the gap to her instead.
-7. **Finish by shipping.** Commit and push (follow the `/commit` flow: show the files and message, then wait for her OK). The draft is done when `emilyhk.com/resume-<XX>.pdf` serves the new version.
+1. **Truthfulness.** Every line must be backed by the Experience facts in `career.md`. Never add a skill or framework from a posting that she doesn't have; name the gap to her instead.
+2. **The Summary is the main lever.** About 3 sentences, 60 to 80 words, 4 rendered lines at most. Use an implied subject, never "I". Order: identity, years and companies; then direction; then evidence. Name methods, not categories, and use posting keywords only where they're true.
+3. **Projects change only for real work.** Ask whether a change applies to this variant only or to every variant.
+4. **Length.** Variants fit one page; `resume.md` can run long. If a variant overflows, show her what spills and propose cuts. Don't cut without her OK.
+5. **Show the PDF, never markdown.** Display it full width in the Claude app's Browser pane:
+   - Serve the repo on localhost only: `preview_start` with a launch.json entry named `resume-pdf`, which runs `python3 -m http.server 8765 --bind 127.0.0.1 --directory <repo root>`. Add the entry to the session's start-folder `.claude/launch.json` if it's missing.
+   - Navigate to `http://127.0.0.1:8765/resume-<XX>.pdf?v=<n>#navpanes=0&view=FitH`.
+   - Bump `?v=` after each rebuild, because changing only the `#` part doesn't reload the viewer.
+   - Don't use a `file://` tab: its sidebar can't be closed.
+6. **Dashes.** The `---` separators (company --- title) are fine. Don't put em-dashes in sentences: they read as AI-written.
+7. **Pace.** Ask questions one at a time. Let her batch text feedback, and rebuild once per batch.
 
 ## Workflow
 
-### 1. Pick the variant
+1. **Pick the variant.** Adapt an existing one if it covers the role family; confirm any new `<XX>` suffix.
+2. **Read the posting.** Try WebFetch first; for JavaScript-rendered job boards, use the browser pane's `get_page_text`. Tell her which must-haves the facts can't support.
+3. **Draft, build, show.** Run `resume/build.sh resume-<XX>.md` (single file; with no argument it rebuilds everything), then show the PDF.
+4. **Iterate** on her batched feedback.
+5. **Wrap up. Every resume session ends with these three steps**; a Stop hook enforces it when a turn ends with DONE ✅:
+   1. *Accuracy pass:* check every resume against the Experience facts, then fix and rebuild any that drifted.
+   2. *Facts pass:* write whatever she confirmed or ruled out into `career.md` → Experience facts.
+   3. *File revision:* fold workflow learnings into this skill and `build.sh`.
+6. **Commit** with the `/commit` flow:
+   - Show her the commit message only, not the file list, and push on her OK.
+   - Never commit company-specific variants.
+   - After a push, check the deploy (`gh run list -L1`), then confirm the live file with `curl -sI "https://emilyhk.com/resume-<XX>.pdf?v=$(date +%s)"`.
 
-Run `ls resume/*.md`. If an existing variant already covers the role family, adapt it in place rather than creating a near-duplicate. Confirm the `<XX>` suffix with Emily before writing.
+## Layout
 
-### 2. Read the posting
-
-Try WebFetch first. Ashby, Greenhouse and Lever pages render with JavaScript and usually come back empty, so open them in the browser pane and use `get_page_text`. Pull out:
-
-- must-haves and nice-to-haves
-- the keywords a screener will match on (methods, model families, frameworks)
-- whether the company says it screens applicants with AI tools, which makes keyword coverage matter more
-
-Tell Emily which must-haves her locked sections can't support. That's information for her; don't paper over it.
-
-### 3. Draft the summary
-
-If Emily gives a draft, critique it briefly first: what each sentence is doing, what's vague, and what conflicts with her stated framing. Then write 2–3 options, or blend the pieces she points to.
-
-Style guide:
-
-- About 3 sentences, 60–80 words, at most 4 rendered lines.
-- Implied subject ("Senior data scientist with…", "Has built…"). Never "I".
-- Order: identity + years + companies → direction → concrete evidence.
-- Name methods, not categories ("random forest ensembles, forecasting, NMF", not "classical ML techniques").
-- Use posting keywords only where they're true.
-
-### 4. Ask about projects
-
-Ask whether there's current project work worth adding. If she names a public repo, read its README so the one-line description is accurate.
-
-### 5. Write, build, iterate
-
-Write the file: front matter, header and locked sections exactly as in `resume.md`, plus the new Summary/Projects. Every resume uses the same layout:
-
-- Header: the name, then phone | city | email, then linkedin | website | github. Each line is centered as a whole; there are no fixed-width boxes. Emily tried exact box-centering on 2026-10-14 and chose the plain version.
-- Section order: Summary → Projects → Experience → Education → Skills & Tools.
-
-Then:
-
-```bash
-resume/build.sh resume-<XX>.md
-pdfinfo resume-<XX>.pdf | grep Pages        # report it; 1 is the usual target
-pdftotext -layout resume-<XX>.pdf - | head  # quick skim of the render
-```
-
-Show the PDF. Repeat for every revision.
-
-If the page overflows, stop and review with Emily (hard rule 5). Show what spills, propose specific cuts, and let her choose, including the choice to keep two pages.
-
-### 6. Check the locked sections
-
-```bash
-cd resume
-lock() { awk '/^## /{p = ($0 ~ /^## (Skills|Experience|Education)/)} p' "$1"; }  # locked sections only, in any order
-diff <(lock resume.md) <(lock resume-<XX>.md)
-```
-
-The only differences it should show are the approved ones below. If it flags anything else, ask Emily before "fixing" it.
-
-**Approved divergences from the base:**
-
-- **All variants** drop Capitol Records, Universal Music Group. The base resume keeps it, and new variants drop it.
-- **`resume-ds.md`** has its own Skills section and its own wording for some Spotify bullets.
-- **`resume-ais.md`** (AI safety; first built for the Generator Residency, 2026-11-01) copies `resume-ds.md`'s locked sections and adds an **AI Safety** section between Summary and Projects.
-
-### 7. Commit, push, verify
-
-1. Run the `/commit` flow. Stage the changed `resume/*.md`, their root `*.pdf`, and this skill if it changed. Commit to `master`, which is what Pages deploys.
-2. Watch the deploy: `gh run list -L1`.
-3. Confirm the live file. The `?v=` query busts the cache:
-
-```bash
-curl -sI "https://emilyhk.com/resume-<XX>.pdf?v=$(date +%s)" | head -3   # 200, application/pdf
-curl -s "https://emilyhk.com/resume-<XX>.pdf?v=$(date +%s)" -o /tmp/live.pdf && pdftotext /tmp/live.pdf - | head -12
-```
-
-## pandoc / LaTeX cheatsheet
+- **Header:** the name, then phone | city | email, then linkedin | website | github. Each line is centered.
+- **Default section order:** Summary, Projects, Experience, Education, Skills & Tools. A variant may reorder; Uber puts Experience first.
+- **Links render blue:** keep `urlcolor: linkblue` and `\definecolor{linkblue}{HTML}{1A56B8}` in every variant's front matter.
+- **ATS parsing (Oracle, Uber, 2026-12):** the parser put the whole "Company --- Title" line in the employer field and also pulled the title out separately. Emily fixes fields by hand, so keep the layout. Re-uploading the PDF mid-application re-ran the parser and wiped her manual corrections: finish the PDF before she starts filling in an ATS form.
 
 | Write | For |
 |---|---|
 | `\&` | ampersand |
-| `---` | em dash |
+| `---` | separator dash |
 | `\hfill` | right-aligned dates on a role line |
-| `\hfill Aug 2022 -- March 2024 \` then `\mbox{}\hfill May 2016 -- May 2021` | a second tenure (Spotify) on its own right-aligned line. `\mbox{}` stops LaTeX from discarding the `\hfill` at the start of a line. |
-| trailing ` \` | line break between Projects entries (not after the last one) |
-| `vs.\ ` | stops LaTeX from treating "vs." as a sentence end |
-| `**[Title](https://…)**` | project titles are links. Never write out a bare URL. |
-
-Links render blue so readers can tell they're clickable: the front matter sets `urlcolor: linkblue`, defined in `header-includes` as `\definecolor{linkblue}{HTML}{1A56B8}`. Keep both lines when creating a new variant.
+| `\hfill Aug 2022 -- March 2024 \` then `\mbox{}\hfill May 2016 -- May 2021` | a second tenure on its own line (`\mbox{}` keeps the `\hfill`) |
+| trailing ` \` | line break between Projects entries (not after the last) |
+| `vs.\ ` | stops LaTeX treating "vs." as a sentence end |
+| `\mbox{AI-native}` | stops a bad hyphen break |
+| `**[Title](https://…)**` | project titles as links; never a bare URL |

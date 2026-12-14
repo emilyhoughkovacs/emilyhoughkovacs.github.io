@@ -34,16 +34,16 @@ Senior data scientist with 10+ years turning large-scale product data into the m
 **[research-watcher](https://github.com/emilyhoughkovacs/research-watcher)** --- daily LLM pipeline (Python, Claude API, GitHub Actions) that ranks and summarizes new AI papers. \
 **[Agentic Customer Behavior Simulator](https://github.com/emilyhoughkovacs/blok-persona-clustering)** --- persona-based agents model real customer purchase intent and behavior. \
 **[Build Your Own LLM](https://emilyhk.com/llm-workshop)** --- writeup from a hands-on workshop building a GPT-style model from scratch (PyTorch). \
-**Semantle** --- word-guessing game (Python, gensim, FastAPI): word2vec embeddings + cosine similarity. \
+**Semantle** --- in-progress rebuild of a word-guessing game (Python, gensim, FastAPI): word2vec + cosine similarity. \
 **Playlistr** --- playlist generator (Python, MongoDB): NMF over Rap Genius song metadata surfaces similar songs.
 
 ## Experience
 
-**Reddit** --- Senior Data Scientist, Ads Marketplace \hfill March 2026 -- October 2026
+**Reddit** --- Senior Data Scientist (Contract), Ads Marketplace \hfill March 2026 -- October 2026
 
-- Owned data science for the identity matching and attribution domain, standing up its measurement foundation (metric taxonomy, pipelines, reporting) in a system that had no true measurement; validated engineering's opportunity-sizing against source data.
-- Built two Airflow ETL pipelines powering an internal dashboard for ads-engineering data amendments and make-goods during account incident remediation, keeping billed and reported figures consistent while cutting manual ticket overhead.
-- Built a supply-and-demand monitoring dashboard surfacing contextual ad-to-post relevance signals across the marketplace, informing inventory and pacing decisions.
+- Built two Airflow ETL pipelines powering an internal dashboard for ads data amendments and make-goods.
+- Owned data science for identity matching and attribution, developing its metric taxonomy; validated engineering's opportunity sizing against source data.
+- Built a supply-and-demand dashboard tracking contextual ad-to-post relevance across the ads marketplace.
 
 **Meta** --- Senior Data Scientist, Reality Labs \hfill July 2024 -- August 2025
 
@@ -54,15 +54,17 @@ Senior data scientist with 10+ years turning large-scale product data into the m
 **Spotify** --- Data Scientist \hfill Aug 2022 -- March 2024 \
 \mbox{}\hfill May 2016 -- May 2021
 
-- Pioneered metrics suite for the creator side of the music marketplace, adopted as source of truth across creator-facing teams.
-- Evaluated and monitored time-to-delivery of podcast content, surfacing supply-chain bottlenecks for podcast partnerships.
-- Built and maintained Tableau dashboards tracking performance of internal and external editorial tools.
-- Produced creator-side insights for Spotify Wrapped '22 and '23 (top editorial tracks, artists, albums), surfaced in Spotify's public, consumer-facing product.
+- Pioneered the metrics suite for the creator side of the two-sided music marketplace, adopted as the source of truth across creator-facing teams.
+- Built several internal data pipelines end to end, first as one of the earliest users of an engineer-built cron and Python scheduler, later in Luigi, Spotify's open-source pipeline framework.
+- Built and maintained data pipelines (Luigi with YAML configs, BigQuery scheduled queries) and Tableau dashboards end to end, tracking performance of products and internal tooling.
+- Built monitoring for time-to-delivery of podcast content, surfacing supply-chain bottlenecks for podcast partnerships.
+- Built and maintained Tableau dashboards tracking performance of products and internal tooling.
+- Produced creator-side insights (top editorial tracks, artists, albums) for Spotify Wrapped '22 and '23, which engaged 156M and 225M+ users.
 
 **Capitol Records, Universal Music Group** --- Data Scientist \hfill November 2021 -- June 2022
 
 - Designed, tested, and implemented metric to measure catalogue consumption for legacy artists.
-- Harnessed Shazam data to identify emerging cities in international markets --- observational analysis informing A\&R investment.
+- Harnessed Shazam data to identify emerging cities in international markets, an observational analysis informing A\&R investment.
 
 **Tumblr** --- Product Analyst \hfill September 2014 -- October 2015
 
@@ -74,8 +76,9 @@ Senior data scientist with 10+ years turning large-scale product data into the m
 
 ## Skills \& Tools
 
-**Languages \& Libraries:** Python (pandas, NumPy, scikit-learn, statsmodels, matplotlib), SQL \
-**Data Platforms \& Pipelines:** GCP BigQuery, PostgreSQL, Hive, HDFS, Airflow, ETL, data pipelines \
-**Statistics \& Analytics:** statistical modeling, metric design, Tableau \
-**AI / ML Tooling:** LLM APIs (OpenAI, Anthropic), embeddings \& vector search, Claude Code, Cursor \
+**Languages \& Libraries:** Python (pandas, NumPy, scikit-learn, statsmodels, matplotlib), SQL (expert) \
+**Data Platforms \& Pipelines:** GCP BigQuery (incl. scheduled queries), PostgreSQL, Hive, HDFS, Airflow, Luigi (YAML-configured pipelines), GitHub Actions, ETL \
+**Statistics \& Measurement:** statistical modeling, hypothesis testing, observational impact analysis, metric design \& source-of-truth definitions, model evaluation \
+**Communication:** Tableau, dashboards, stakeholder-facing analysis for technical and non-technical audiences \
+**AI / ML Tooling:** Claude Code (skills, hooks, subagents), LLM APIs (OpenAI, Anthropic), embeddings \& vector search, Cursor \
 **Engineering:** Git, GitHub, Flask

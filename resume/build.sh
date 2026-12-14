@@ -36,6 +36,15 @@ for SRC in "${sources[@]}"; do
   OUT="../${SRC%.md}.pdf"
   echo "Building $OUT from $SRC..."
   pandoc "$SRC" -o "$OUT" --pdf-engine=xelatex
+  # Report the page count. resume.md is the internal master and can run long;
+  # every other variant should fit on one page.
+  if command -v pdfinfo >/dev/null 2>&1; then
+    pages=$(pdfinfo "$OUT" | awk '/^Pages:/ {print $2}')
+    echo "  $OUT: $pages page(s)"
+    if [ "$SRC" != "resume.md" ] && [ "$pages" -gt 1 ]; then
+      echo "  WARNING: $SRC runs past one page. Review before cutting anything." >&2
+    fi
+  fi
 done
 
 echo "Done."
