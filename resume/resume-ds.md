@@ -69,7 +69,7 @@ Senior data scientist with 12+ years turning messy, large-scale product data int
 ## Skills \& Tools
 
 **Languages \& Libraries:** Python (pandas, NumPy, scikit-learn, statsmodels, matplotlib), SQL (expert) \
-**Statistics \& Measurement:** statistical modeling, observational impact analysis, metric design \& source-of-truth definitions, forecasting, model evaluation \
+**Statistics \& Measurement:** statistical modeling, observational impact analysis, metric design \& source-of-truth definitions, model evaluation \
 **Data Platforms \& Pipelines:** GCP BigQuery, PostgreSQL, Hive, HDFS, Airflow, ETL, data pipelines \
 **AI / ML Tooling:** LLM APIs (OpenAI, Anthropic), embeddings \& vector search \
 **Communication:** Tableau, dashboards, stakeholder-facing analysis for technical and non-technical audiences

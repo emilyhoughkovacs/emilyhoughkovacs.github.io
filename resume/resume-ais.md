@@ -74,7 +74,7 @@ Senior data scientist with 12+ years at Reddit, Meta, and Spotify, now transitio
 ## Skills \& Tools
 
 **Languages \& Libraries:** Python (pandas, NumPy, scikit-learn, statsmodels, matplotlib), SQL (expert) \
-**Statistics \& Measurement:** statistical modeling, observational analysis, metric design, forecasting, model evaluation \
+**Statistics \& Measurement:** statistical modeling, observational analysis, metric design, model evaluation \
 **Data Platforms \& Pipelines:** GCP BigQuery, PostgreSQL, Hive, HDFS, Airflow, ETL, data pipelines \
 **AI / ML Tooling:** LLM APIs (OpenAI, Anthropic), embeddings \& vector search, Claude Code, Cursor \
 **Communication:** Tableau, dashboards, stakeholder-facing analysis for technical and non-technical audiences
