@@ -1,4 +1,5 @@
 ---
+mathjax: true
 layout: post
 title: "Hypothesis Testing: T-Tests, ANOVA, and Paired T-Tests"
 date: 2022-06-26 17:42:00

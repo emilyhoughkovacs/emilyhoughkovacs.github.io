@@ -27,7 +27,7 @@ linkedin.com/in/emilyhoughkovacs \ \textbar\ www.emilyhk.com \ \textbar\ github.
 
 ## Summary
 
-Senior data scientist with 10+ years at Reddit, Meta, and Spotify, focused on the analytics engineering layer: the metrics frameworks, data models, and pipelines that teams trust as their source of truth. Expert in dimensional modeling and SQL, with hands-on experience across BigQuery, Airflow, and ETL design. Consistently partners with engineering to turn raw event data into well-modeled, well-documented assets that power dashboards and decisions across the organization.
+Senior data scientist with 12+ years at Reddit, Meta, and Spotify, focused on the analytics engineering layer: the metrics frameworks, data models, and pipelines that teams trust as their source of truth. Expert in dimensional modeling and SQL, with hands-on experience across BigQuery, Airflow, and ETL design. Consistently partners with engineering to turn raw event data into well-modeled, well-documented assets that power dashboards and decisions across the organization.
 
 ## Projects
 

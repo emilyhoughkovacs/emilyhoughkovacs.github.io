@@ -27,7 +27,7 @@ linkedin.com/in/emilyhoughkovacs \ \textbar\ www.emilyhk.com \ \textbar\ github.
 
 ## Summary
 
-Senior data scientist with 10+ years turning large-scale product data into the metrics, models, and decisions teams act on, at Reddit, Meta, and Spotify. Partners across product, engineering, and business to build ETL pipelines, define source-of-truth metrics, and deliver ML-driven insights, with the statistical judgment to know which numbers to trust.
+Senior data scientist with 12+ years turning large-scale product data into the metrics, models, and decisions teams act on, at Reddit, Meta, and Spotify. Partners across product, engineering, and business to build ETL pipelines, define source-of-truth metrics, and deliver ML-driven insights, with the statistical judgment to know which numbers to trust.
 
 ## Projects
 

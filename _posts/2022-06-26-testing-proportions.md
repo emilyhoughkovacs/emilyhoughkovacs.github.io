@@ -1,4 +1,5 @@
 ---
+mathjax: true
 layout: post
 title: "Hypothesis Testing: Testing Proportions and Types of Errors"
 date: 2022-06-26 15:40:00

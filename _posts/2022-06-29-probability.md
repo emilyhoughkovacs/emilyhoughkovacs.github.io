@@ -1,4 +1,5 @@
 ---
+mathjax: true
 layout: post
 title: "Probability: Expectation, Variance, and Conditional Probability"
 date: 2022-06-29 17:22:00
