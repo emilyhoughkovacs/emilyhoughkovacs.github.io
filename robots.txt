@@ -1,3 +1,16 @@
+# Search engines and AI search: allowed, except these two PDFs
 User-agent: *
 Disallow: /resume-mle.pdf
 Disallow: /resume-ae.pdf
+
+# AI training crawlers and training opt-out tokens: blocked site-wide
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: CCBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: Bytespider
+User-agent: AI2Bot
+Disallow: /
